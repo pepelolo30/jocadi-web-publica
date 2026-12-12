@@ -240,7 +240,7 @@ ul { padding-left: 1.2em; }
 .formulario input:focus, .formulario textarea:focus { outline: 3px solid rgba(200,22,29,.25); border-color: var(--rojo); }
 .formulario .acepto { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; color: var(--texto); }
 .formulario .acepto input { margin-top: 5px; width: 18px; height: 18px; flex: none; accent-color: var(--rojo); }
-.formulario .aviso { font-size: .88rem; color: var(--suave); margin: 0; }
+.formulario .nota-legal { font-size: .88rem; color: var(--suave); margin: 0; }
 .formulario .trampa { position: absolute; left: -9999px; }
 .formulario button { cursor: pointer; font: inherit; font-weight: 700; justify-self: start; }
 .formulario button:disabled { opacity: .6; cursor: wait; }
