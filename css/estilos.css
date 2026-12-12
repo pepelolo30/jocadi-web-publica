@@ -247,3 +247,15 @@ ul { padding-left: 1.2em; }
 .formulario .estado { margin: 0; font-weight: 700; }
 .formulario .estado.ok { color: #1d6b32; }
 .formulario .estado.error { color: var(--rojo-oscuro); }
+
+/* WhatsApp */
+.whatsapp-flotante {
+  position: fixed; z-index: 50; width: 58px; height: 58px; border-radius: 50%;
+  right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: grid; place-items: center; background: #25d366; color: #fff;
+  box-shadow: 0 4px 14px rgba(0,0,0,.25); transition: transform .15s ease;
+}
+.whatsapp-flotante:hover { transform: scale(1.06); color: #fff; }
+.whatsapp-flotante:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.enlace-whatsapp { font-weight: 700; }
+@media print { .whatsapp-flotante { display: none; } }
