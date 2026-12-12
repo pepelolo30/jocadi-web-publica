@@ -105,6 +105,33 @@
   </section>
 </div>
 
+<section class="seccion" id="formulario">
+  <div class="contenedor">
+    <h2>Escríbenos desde aquí</h2>
+    <p class="intro">Cuéntanos qué necesitas y te responderemos por correo o por teléfono. Si tienes un archivo o una foto, envíalos a info@jocadi.net.</p>
+    <form class="formulario" action="https://formsubmit.co/info@jocadi.net" method="POST"
+      data-enviando="Enviando…"
+      data-ok="¡Gracias! Hemos recibido tu mensaje y te responderemos pronto."
+      data-error="No se ha podido enviar. Vuelve a intentarlo o escríbenos a info@jocadi.net.">
+      <input type="hidden" name="_subject" value="Consulta desde jocadi.net (castellano)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <div class="trampa" aria-hidden="true"><label for="f-honey">No omplir</label><input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <div class="fila">
+        <div><label for="f-nombre">Nombre</label><input type="text" id="f-nombre" name="Nombre" autocomplete="name" required></div>
+        <div><label for="f-tel">Teléfono <span class="opcional">(opcional)</span></label><input type="tel" id="f-tel" name="Teléfono" autocomplete="tel"></div>
+      </div>
+      <div><label for="f-email">Correo electrónico</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+      <div><label for="f-mensaje">¿Qué necesitas?</label><textarea id="f-mensaje" name="Mensaje" required placeholder="Por ejemplo: 200 tarjetas de visita a doble cara para la semana que viene"></textarea></div>
+      <label class="acepto"><input type="checkbox" name="Acepta la privacidad" value="Sí" required> <span>He leído y acepto la <a href="/es/privacidad.html">política de privacidad</a>.</span></label>
+      <p class="aviso">Responsable: JOCADI DE L'AMETLLA DEL VALLÈS S.L. Usamos tus datos solo para responderte. El formulario lo envía el servicio FormSubmit. Puedes ejercer tus derechos en info@jocadi.net.</p>
+      <button type="submit" class="boton">Enviar</button>
+      <p class="estado" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<script src="/js/formulario.js" defer></script>
+
 <section class="seccion">
   <div class="contenedor">
     <h2>Cómo pedir presupuesto</h2>

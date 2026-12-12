@@ -105,6 +105,33 @@
   </section>
 </div>
 
+<section class="seccion" id="formulari">
+  <div class="contenedor">
+    <h2>Escriu-nos des d'aquí</h2>
+    <p class="intro">Explica'ns què necessites i et respondrem per correu o per telèfon. Si tens un arxiu o una foto, envia'ls a info@jocadi.net.</p>
+    <form class="formulario" action="https://formsubmit.co/info@jocadi.net" method="POST"
+      data-enviando="Enviant…"
+      data-ok="Gràcies! Hem rebut el teu missatge i et respondrem aviat."
+      data-error="No s'ha pogut enviar. Torna-ho a provar o escriu-nos a info@jocadi.net.">
+      <input type="hidden" name="_subject" value="Consulta des de jocadi.net (català)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <div class="trampa" aria-hidden="true"><label for="f-honey">No omplir</label><input type="text" id="f-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <div class="fila">
+        <div><label for="f-nombre">Nom</label><input type="text" id="f-nombre" name="Nom" autocomplete="name" required></div>
+        <div><label for="f-tel">Telèfon <span class="opcional">(opcional)</span></label><input type="tel" id="f-tel" name="Telèfon" autocomplete="tel"></div>
+      </div>
+      <div><label for="f-email">Correu electrònic</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+      <div><label for="f-mensaje">Què necessites?</label><textarea id="f-mensaje" name="Missatge" required placeholder="Per exemple: 200 targetes de visita a doble cara per a la setmana que ve"></textarea></div>
+      <label class="acepto"><input type="checkbox" name="Accepta la privacitat" value="Sí" required> <span>He llegit i accepto la <a href="/privacitat.html">política de privacitat</a>.</span></label>
+      <p class="aviso">Responsable: JOCADI DE L'AMETLLA DEL VALLÈS S.L. Fem servir les teves dades només per respondre't. El formulari l'envia el servei FormSubmit. Pots exercir els teus drets a info@jocadi.net.</p>
+      <button type="submit" class="boton">Enviar</button>
+      <p class="estado" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<script src="/js/formulario.js" defer></script>
+
 <section class="seccion">
   <div class="contenedor">
     <h2>Com demanar pressupost</h2>

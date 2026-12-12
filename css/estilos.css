@@ -226,3 +226,24 @@ ul { padding-left: 1.2em; }
   .galeria { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .galeria figcaption { font-size: .82rem; }
 }
+
+/* Formulario de contacto */
+.formulario { display: grid; gap: 16px; max-width: 640px; }
+.formulario .fila { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.formulario label { display: block; font-weight: 700; color: var(--tinta); margin-bottom: 6px; }
+.formulario .opcional { font-weight: 400; color: var(--suave); }
+.formulario input[type="text"], .formulario input[type="email"], .formulario input[type="tel"], .formulario textarea {
+  width: 100%; box-sizing: border-box; padding: 12px 14px; font: inherit; font-size: 1rem; color: var(--tinta);
+  background: #fff; border: 1px solid #b9b6b1; border-radius: 8px;
+}
+.formulario textarea { min-height: 150px; resize: vertical; }
+.formulario input:focus, .formulario textarea:focus { outline: 3px solid rgba(200,22,29,.25); border-color: var(--rojo); }
+.formulario .acepto { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; color: var(--texto); }
+.formulario .acepto input { margin-top: 5px; width: 18px; height: 18px; flex: none; accent-color: var(--rojo); }
+.formulario .aviso { font-size: .88rem; color: var(--suave); margin: 0; }
+.formulario .trampa { position: absolute; left: -9999px; }
+.formulario button { cursor: pointer; font: inherit; font-weight: 700; justify-self: start; }
+.formulario button:disabled { opacity: .6; cursor: wait; }
+.formulario .estado { margin: 0; font-weight: 700; }
+.formulario .estado.ok { color: #1d6b32; }
+.formulario .estado.error { color: var(--rojo-oscuro); }
