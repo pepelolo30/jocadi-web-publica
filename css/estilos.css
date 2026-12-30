@@ -272,3 +272,9 @@ ul { padding-left: 1.2em; }
 .any-nou .x { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: #fff; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 4px 8px; }
 @keyframes anyEntra { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .any-nou[open] { animation: none; } }
+
+.logo.con-gorro { position: relative; display: inline-block; }
+.logo .gorro { position: absolute; width: 36px; height: 30px; left: -12px; top: -9px; transform: rotate(-18deg); pointer-events: none; filter: drop-shadow(0 1px 1px rgba(0,0,0,.3)); }
+.nieve { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 50; }
+.nieve i { position: absolute; top: -10px; border-radius: 50%; background: #fff; box-shadow: 0 0 2px rgba(0,0,0,.25); animation: nieve linear infinite; }
+@keyframes nieve { to { transform: translate(var(--dx), 105vh); } }
