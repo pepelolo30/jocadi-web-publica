@@ -259,3 +259,16 @@ ul { padding-left: 1.2em; }
 .whatsapp-flotante:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
 .enlace-whatsapp { font-weight: 700; }
 @media print { .whatsapp-flotante { display: none; } }
+
+.any-nou { border: 0; border-radius: 16px; padding: 0; max-width: min(420px, calc(100vw - 32px)); width: 100%; background: radial-gradient(circle at 50% 0, var(--rojo), var(--rojo-oscuro) 80%); color: #fff; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.any-nou::backdrop { background: rgba(20,10,10,.65); }
+.any-nou[open] { animation: anyEntra .5s cubic-bezier(.2,1.3,.4,1) both; }
+.any-nou .cuerpo { position: relative; padding: 40px 28px 30px; }
+.any-nou h2 { color: #fff; margin: 0 0 6px; }
+.any-nou .anyo { font-size: 4rem; font-weight: 800; line-height: 1; margin: 0 0 16px; letter-spacing: -.02em; }
+.any-nou p { color: #fff; margin: 0 0 12px; }
+.any-nou .motivos { font-size: 2.2rem; margin-bottom: 8px; }
+.any-nou .boton { background: #fff; color: var(--rojo-oscuro); border: 0; margin-top: 8px; cursor: pointer; font: inherit; font-weight: 700; padding: 12px 26px; border-radius: 999px; }
+.any-nou .x { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: #fff; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: 4px 8px; }
+@keyframes anyEntra { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .any-nou[open] { animation: none; } }
