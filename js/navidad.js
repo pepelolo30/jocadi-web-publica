@@ -14,6 +14,33 @@
       '<circle cx="53" cy="11" r="6" fill="#fff"/></svg>');
   }
 
+  if (logo) {
+    var es = document.documentElement.lang === 'es';
+    logo.insertAdjacentHTML('afterend',
+      '<span class="letrero-nadal"><i aria-hidden="true">✦</i>' + (es ? 'Feliz Navidad' : 'Bon Nadal') + '<i aria-hidden="true">✦</i></span>');
+    var letrero = logo.nextElementSibling;
+    var vecinos = document.querySelectorAll('.cabecera nav .menu, .cabecera .idiomas');
+    var choca = function () {
+      var r = letrero.getBoundingClientRect();
+      for (var k = 0; k < vecinos.length; k++) {
+        var v = vecinos[k].getBoundingClientRect();
+        if (r.right + 8 > v.left && r.left < v.right && r.bottom > v.top && r.top < v.bottom) return true;
+      }
+      return r.right > document.documentElement.clientWidth - 4;
+    };
+    var colocar = function () {
+      var niveles = ['', 'compacto', 'compacto mini', 'oculto'];
+      for (var k = 0; k < niveles.length; k++) {
+        letrero.className = 'letrero-nadal ' + niveles[k];
+        letrero.style.left = (logo.offsetLeft + logo.offsetWidth + (k > 1 ? 6 : 14)) + 'px';
+        letrero.style.top = (logo.offsetTop + logo.offsetHeight / 2) + 'px';
+        if (!choca()) break;
+      }
+    };
+    colocar();
+    window.addEventListener('resize', colocar);
+  }
+
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var capa = document.createElement('div');
   capa.className = 'nieve';
